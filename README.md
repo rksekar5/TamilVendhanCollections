@@ -46,4 +46,4 @@ The Pages worker substitutes the request origin in canonical/social URLs and sit
 
 This workflow updates Cloudflare Pages only. The previous ChatGPT Site is a separate deployment and is not automatically changed by this repository.
 
-Browser regression tests cover Open design page at desktop and mobile widths, direct product links, reload and return to the collection. CI requires them to pass before deployment.
+Browser regression tests cover Share design at desktop and mobile widths, direct product links, reload and return to the collection. Every active product popup is checked for sharing/enquiry controls and absence of the removed navigation link. CI requires them to pass before deployment.
