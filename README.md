@@ -28,11 +28,14 @@ Official guide: https://developers.cloudflare.com/pages/how-to/use-direct-upload
 
 ## Local checks
 
-Use Node.js 24. No application dependency installation is needed.
+Use Node.js 24. Install the locked development dependencies for browser tests.
 
 ```sh
+npm ci
 npm run build
 npm test
+npx playwright install chromium
+npm run test:browser
 ```
 
 Tests cover product pages, metadata, routing, genuine 404s and WhatsApp message construction. They do not send messages.
@@ -42,3 +45,5 @@ The Pages worker substitutes the request origin in canonical/social URLs and sit
 ## Hosting scope
 
 This workflow updates Cloudflare Pages only. The previous ChatGPT Site is a separate deployment and is not automatically changed by this repository.
+
+Browser regression tests cover Open design page at desktop and mobile widths, direct product links, reload and return to the collection. CI requires them to pass before deployment.

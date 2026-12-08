@@ -9,6 +9,7 @@ let visibleCount = 12;
 let selectedProduct;
 let handlingHistory = false;
 const initialTitle = document.title;
+const isDesignPage = /^\/design\/[A-Za-z0-9-]+\/$/.test(location.pathname);
 const sheetTitle = product => catalogue.sheets.find(sheet => sheet.id === product.sheet)?.title || labels[product.category];
 const designURL = product => new URL(`/design/${product.id}/`, location.origin).href;
 const canonicalProduct = product => product?.duplicateOf ? catalogue.products.find(item => item.id === product.duplicateOf) : product;
@@ -169,7 +170,26 @@ function showProduct(product, updateURL = true) {
   $('#share-fallback').hidden = true;
   if (updateURL) history.pushState({ design: product.id }, '', `/?design=${encodeURIComponent(product.id)}`);
   document.title = `${product.name} (${product.id}) | Tamil Vendhan Collections`;
-  if (!$('#product-dialog').open) $('#product-dialog').showModal();
+  if (isDesignPage) {
+    // A permalink must render a page, not reopen the catalogue modal.
+    const dialog = $('#product-dialog');
+    if (dialog.tagName === 'DIALOG') {
+      const page = node('section', 'design-page-content');
+      page.id = 'product-dialog';
+      page.setAttribute('aria-labelledby', 'product-title');
+      const back = node('a', 'text-link design-back', 'Back to collection');
+      back.href = '/#collections';
+      $('.dialog-close', dialog).remove();
+      $('#design-permalink').remove();
+      const heading = node('h1', '', product.name);
+      heading.id = 'product-title';
+      $('#product-title').replaceWith(heading);
+      page.append(back, ...dialog.childNodes);
+      dialog.replaceWith(page);
+      document.body.classList.add('design-page');
+      page.setAttribute('role', 'main');
+    }
+  } else if (!$('#product-dialog').open) $('#product-dialog').showModal();
   $('#product-dialog .product-dialog-inner').scrollTop = 0;
 }
 
