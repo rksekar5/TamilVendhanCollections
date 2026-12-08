@@ -80,3 +80,21 @@ h1,h2,h3,.detail-id{font-variant-numeric:lining-nums}
  .product-directory ul{grid-template-columns:1fr}.info-content table{font-size:.75rem}.info-content th,.info-content td{padding:8px 4px}
  .footer-bottom .text-link{margin-right:0;font-size:.875rem}.catalogue-meta .text-link{min-height:44px}.filters .filter{min-height:44px}
 }
+
+/* Product permalinks are standalone pages, while catalogue cards remain dialogs. */
+body.design-page > :not(#product-dialog):not(#info-dialog):not(script){display:none!important}
+body.design-page{background:var(--cream,#faf5f2)}
+.design-page #product-dialog{position:relative;display:flex;flex-direction:column;inset:auto;width:min(1100px,100%);max-height:none;margin:24px auto;overflow:visible;background:#fff;border:1px solid var(--line);border-radius:8px;color:var(--ink)}
+.design-back{padding:20px 24px;min-height:48px;align-self:flex-start}
+.design-page #product-dialog .product-dialog-inner{overflow:visible;display:grid;grid-template-columns:1fr 1fr}
+.design-page .detail-visual{padding-top:32px;align-self:start}
+.design-page .detail-visual #detail-image{margin:0 auto}
+.design-page .detail-copy{padding-top:32px}
+.design-page #product-title{font-size:clamp(2rem,4vw,3rem)}
+.design-page .dialog-actions{position:sticky;bottom:0}
+@media(max-width:700px){
+ .design-page #product-dialog{margin:0;border:0;border-radius:0}
+ .design-page #product-dialog .product-dialog-inner{display:block}
+ .design-page .detail-visual{padding-top:8px}
+ .design-page .detail-copy{padding-top:20px}
+}
