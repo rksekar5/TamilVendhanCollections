@@ -1,0 +1,4320 @@
+{
+  "business": {
+    "name": "Tamil Vendhan Collections",
+    "whatsapp": "919342095812",
+    "displayPhone": "+91 93420 95812",
+    "tagline": "Little tees. Big personality.",
+    "instagram": null,
+    "location": null,
+    "about": null,
+    "paymentMethods": [],
+    "dispatchTime": null,
+    "exchangePolicy": null,
+    "christmasCutoff": null,
+    "printMethod": null,
+    "careInstructions": null
+  },
+  "colours": [
+    [
+      "White",
+      "#f5f4ed"
+    ],
+    [
+      "Black",
+      "#242424"
+    ],
+    [
+      "Red",
+      "#dc242f"
+    ],
+    [
+      "Baby pink",
+      "#ef9fc6"
+    ],
+    [
+      "Sky blue",
+      "#58c5ed"
+    ],
+    [
+      "Royal blue",
+      "#2446d5"
+    ],
+    [
+      "Maroon",
+      "#790e2e"
+    ],
+    [
+      "Lavender",
+      "#b18de3"
+    ],
+    [
+      "Yellow",
+      "#f6d63d"
+    ],
+    [
+      "Bottle green",
+      "#006544"
+    ],
+    [
+      "Beige",
+      "#e9d4ac"
+    ],
+    [
+      "Navy blue",
+      "#183553"
+    ]
+  ],
+  "sheets": [
+    {
+      "id": "christmas-classics",
+      "title": "Christmas Classics",
+      "image": "assets/christmas-classics.webp"
+    },
+    {
+      "id": "christmas-personalised",
+      "title": "Christmas Personalised",
+      "image": "assets/christmas-personalised.webp"
+    },
+    {
+      "id": "christmas-celebration",
+      "title": "Christmas Celebration",
+      "image": "assets/christmas-celebration.webp"
+    },
+    {
+      "id": "christmas-playful",
+      "title": "Christmas Playful",
+      "image": "assets/christmas-playful.webp"
+    },
+    {
+      "id": "christmas-winter",
+      "title": "Christmas Winter",
+      "image": "assets/christmas-winter.webp"
+    },
+    {
+      "id": "cotton-essentials",
+      "title": "Cotton Essentials",
+      "image": "assets/cotton-essentials.webp"
+    },
+    {
+      "id": "devotional-a",
+      "title": "Devotional A",
+      "image": "assets/devotional-a.webp"
+    },
+    {
+      "id": "devotional-b",
+      "title": "Devotional B",
+      "image": "assets/devotional-b.webp"
+    },
+    {
+      "id": "devotional-c",
+      "title": "Devotional C",
+      "image": "assets/devotional-c.webp"
+    }
+  ],
+  "products": [
+    {
+      "id": "X1-01",
+      "name": "Santa & his gift sack",
+      "category": "christmas",
+      "sheet": "christmas-classics",
+      "designNumber": 1,
+      "image": "assets/christmas-classics.webp",
+      "imageWidth": 974,
+      "imageHeight": 1218,
+      "crop": [
+        25,
+        400,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X3-01",
+      "name": "Christmas teddy",
+      "category": "christmas",
+      "sheet": "christmas-celebration",
+      "designNumber": 1,
+      "image": "assets/christmas-celebration.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        25,
+        338,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "DA-08",
+      "name": "Murugan hugging a peacock",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 8,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        687,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "E-08",
+      "name": "Lavender cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 8,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        708,
+        506,
+        200,
+        115
+      ],
+      "colours": [
+        "Lavender"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "X1-05",
+      "name": "Little festive penguin",
+      "category": "christmas",
+      "sheet": "christmas-classics",
+      "designNumber": 5,
+      "image": "assets/christmas-classics.webp",
+      "imageWidth": 974,
+      "imageHeight": 1218,
+      "crop": [
+        335,
+        665,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X2-02",
+      "name": "Little honey bee",
+      "category": "christmas",
+      "sheet": "christmas-personalised",
+      "designNumber": 2,
+      "image": "assets/christmas-personalised.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        335,
+        338,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [
+        "X5-05"
+      ],
+      "personalisable": false,
+      "alternateReferences": [
+        "X5-05"
+      ]
+    },
+    {
+      "id": "DB-04",
+      "name": "Little Murugan holding his vel",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 4,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        687,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "E-10",
+      "name": "Bottle green cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 10,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        281,
+        652,
+        200,
+        115
+      ],
+      "colours": [
+        "Bottle green"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "X1-03",
+      "name": "Snowman in a scarf",
+      "category": "christmas",
+      "sheet": "christmas-classics",
+      "designNumber": 3,
+      "image": "assets/christmas-classics.webp",
+      "imageWidth": 974,
+      "imageHeight": 1218,
+      "crop": [
+        640,
+        400,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X3-06",
+      "name": "Penguin present party",
+      "category": "christmas",
+      "sheet": "christmas-celebration",
+      "designNumber": 6,
+      "image": "assets/christmas-celebration.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        640,
+        610,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "DC-06",
+      "name": "Little Rama with bow",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 6,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        310,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "rama",
+        "ram"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "E-05",
+      "name": "Sky blue cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 5,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        63,
+        506,
+        200,
+        115
+      ],
+      "colours": [
+        "Sky blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "X1-02",
+      "name": "Little Christmas reindeer",
+      "category": "christmas",
+      "sheet": "christmas-classics",
+      "designNumber": 2,
+      "image": "assets/christmas-classics.webp",
+      "imageWidth": 974,
+      "imageHeight": 1218,
+      "crop": [
+        335,
+        400,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X1-04",
+      "name": "Christmas tree & presents",
+      "category": "christmas",
+      "sheet": "christmas-classics",
+      "designNumber": 4,
+      "image": "assets/christmas-classics.webp",
+      "imageWidth": 974,
+      "imageHeight": 1218,
+      "crop": [
+        25,
+        665,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X1-06",
+      "name": "Santa & reindeer friends",
+      "category": "christmas",
+      "sheet": "christmas-classics",
+      "designNumber": 6,
+      "image": "assets/christmas-classics.webp",
+      "imageWidth": 974,
+      "imageHeight": 1218,
+      "crop": [
+        640,
+        665,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X2-01",
+      "name": "Snowman family",
+      "category": "christmas",
+      "sheet": "christmas-personalised",
+      "designNumber": 1,
+      "image": "assets/christmas-personalised.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        25,
+        338,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": true,
+      "sampleName": "Kavin"
+    },
+    {
+      "id": "X2-03",
+      "name": "Penguin family · red preview",
+      "category": "christmas",
+      "sheet": "christmas-personalised",
+      "designNumber": 3,
+      "image": "assets/christmas-personalised.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        640,
+        338,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": true,
+      "sampleName": "Jerry"
+    },
+    {
+      "id": "X2-04",
+      "name": "Penguin family · pink preview",
+      "category": "christmas",
+      "sheet": "christmas-personalised",
+      "designNumber": 4,
+      "image": "assets/christmas-personalised.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        25,
+        610,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": true,
+      "sampleName": "Jessie"
+    },
+    {
+      "id": "X2-05",
+      "name": "Penguin & Christmas tree",
+      "category": "christmas",
+      "sheet": "christmas-personalised",
+      "designNumber": 5,
+      "image": "assets/christmas-personalised.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        335,
+        610,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X2-06",
+      "name": "Reindeer Christmas",
+      "category": "christmas",
+      "sheet": "christmas-personalised",
+      "designNumber": 6,
+      "image": "assets/christmas-personalised.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        640,
+        610,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X3-02",
+      "name": "Christmas tree",
+      "category": "christmas",
+      "sheet": "christmas-celebration",
+      "designNumber": 2,
+      "image": "assets/christmas-celebration.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        335,
+        338,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": true,
+      "sampleName": "Elsa"
+    },
+    {
+      "id": "X3-03",
+      "name": "Merry Christmas",
+      "category": "christmas",
+      "sheet": "christmas-celebration",
+      "designNumber": 3,
+      "image": "assets/christmas-celebration.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        640,
+        338,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": true,
+      "sampleName": "Sonia"
+    },
+    {
+      "id": "X3-04",
+      "name": "Festive friends",
+      "category": "christmas",
+      "sheet": "christmas-celebration",
+      "designNumber": 4,
+      "image": "assets/christmas-celebration.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        25,
+        610,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X3-05",
+      "name": "Snowman trio",
+      "category": "christmas",
+      "sheet": "christmas-celebration",
+      "designNumber": 5,
+      "image": "assets/christmas-celebration.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        335,
+        610,
+        300,
+        265
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": true,
+      "sampleName": "Kavin"
+    },
+    {
+      "id": "X4-01",
+      "name": "Little festive reindeer",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 1,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        36,
+        225,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-02",
+      "name": "Snowman friends",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 2,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        270,
+        225,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-03",
+      "name": "Snowman & reindeer",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 3,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        500,
+        225,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-04",
+      "name": "Christmas characters",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 4,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        725,
+        225,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-05",
+      "name": "Merry Merry Christmas",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 5,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        36,
+        421,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-06",
+      "name": "Festive character strips",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 6,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        270,
+        421,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-07",
+      "name": "Winter Santa",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 7,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        500,
+        421,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-08",
+      "name": "Festive favourites",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 8,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        725,
+        421,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-09",
+      "name": "Merry Christmas Santa",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 9,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        36,
+        615,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-10",
+      "name": "Christmas stockings",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 10,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        270,
+        615,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-11",
+      "name": "Penguin family",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 11,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        500,
+        615,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X4-12",
+      "name": "Christmas collage",
+      "category": "christmas",
+      "sheet": "christmas-playful",
+      "designNumber": 12,
+      "image": "assets/christmas-playful.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        725,
+        615,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-01",
+      "name": "Merry Christmas lettering",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 1,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        36,
+        225,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-02",
+      "name": "Little winter snowman",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 2,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        270,
+        225,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-03",
+      "name": "Cosy winter owl",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 3,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        500,
+        225,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-04",
+      "name": "Santa hat Christmas",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 4,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        725,
+        225,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-05",
+      "name": "Little honey bee",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 5,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        36,
+        421,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": false,
+      "tags": [],
+      "personalisable": false,
+      "duplicateOf": "X2-02"
+    },
+    {
+      "id": "X5-06",
+      "name": "Penguin in blue",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 6,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        270,
+        421,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-07",
+      "name": "Cosy blue penguin",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 7,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        500,
+        421,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-08",
+      "name": "Penguin in lavender",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 8,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        725,
+        421,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-09",
+      "name": "Santa & antlers",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 9,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        36,
+        615,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-10",
+      "name": "Teddy by the tree",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 10,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        270,
+        615,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-11",
+      "name": "Festive Christmas lettering",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 11,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        500,
+        615,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "X5-12",
+      "name": "Winter snowman trio",
+      "category": "christmas",
+      "sheet": "christmas-winter",
+      "designNumber": 12,
+      "image": "assets/christmas-winter.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        725,
+        615,
+        222,
+        193
+      ],
+      "colours": [
+        "White",
+        "Black",
+        "Red",
+        "Baby pink",
+        "Sky blue",
+        "Royal blue",
+        "Maroon",
+        "Lavender",
+        "Yellow",
+        "Bottle green",
+        "Beige",
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false
+    },
+    {
+      "id": "E-01",
+      "name": "White cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 1,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        63,
+        356,
+        200,
+        120
+      ],
+      "colours": [
+        "White"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "E-02",
+      "name": "Black cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 2,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        281,
+        356,
+        200,
+        120
+      ],
+      "colours": [
+        "Black"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "E-03",
+      "name": "Red cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 3,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        495,
+        356,
+        200,
+        120
+      ],
+      "colours": [
+        "Red"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "E-04",
+      "name": "Baby pink cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 4,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        708,
+        356,
+        200,
+        120
+      ],
+      "colours": [
+        "Baby pink"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "E-06",
+      "name": "Royal blue cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 6,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        281,
+        506,
+        200,
+        115
+      ],
+      "colours": [
+        "Royal blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "E-07",
+      "name": "Maroon cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 7,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        495,
+        506,
+        200,
+        115
+      ],
+      "colours": [
+        "Maroon"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "E-09",
+      "name": "Yellow cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 9,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        63,
+        652,
+        200,
+        115
+      ],
+      "colours": [
+        "Yellow"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "E-11",
+      "name": "Beige cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 11,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        495,
+        652,
+        200,
+        115
+      ],
+      "colours": [
+        "Beige"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "E-12",
+      "name": "Navy blue cotton tee",
+      "category": "essentials",
+      "sheet": "cotton-essentials",
+      "designNumber": 12,
+      "image": "assets/cotton-essentials.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        708,
+        652,
+        200,
+        115
+      ],
+      "colours": [
+        "Navy blue"
+      ],
+      "ages": [
+        "0–1 year",
+        "1–2 years",
+        "2–3 years",
+        "3–4 years",
+        "4–5 years",
+        "6–7 years",
+        "8–9 years",
+        "10–11 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "sizes": [
+        {
+          "label": "20 (0–1 year)",
+          "value": "20 (0–1 year)"
+        },
+        {
+          "label": "22 (1–2 years)",
+          "value": "22 (1–2 years)"
+        },
+        {
+          "label": "24 (2–3 years)",
+          "value": "24 (2–3 years)"
+        },
+        {
+          "label": "26 (3–4 years)",
+          "value": "26 (3–4 years)"
+        },
+        {
+          "label": "28 (4–5 years)",
+          "value": "28 (4–5 years)"
+        },
+        {
+          "label": "30 (6–7 years)",
+          "value": "30 (6–7 years)"
+        },
+        {
+          "label": "32 (8–9 years)",
+          "value": "32 (8–9 years)"
+        },
+        {
+          "label": "34 (10–11 years)",
+          "value": "34 (10–11 years)"
+        }
+      ]
+    },
+    {
+      "id": "DA-01",
+      "name": "Murugan with vel & peacock",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 1,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        122,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-02",
+      "name": "Murugan riding a peacock",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 2,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        310,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-03",
+      "name": "Baby Murugan with peacock feathers",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 3,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        499,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-04",
+      "name": "Little Murugan with golden vel",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 4,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        687,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-05",
+      "name": "Murugan portrait & peacock feather",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 5,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        122,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-06",
+      "name": "Devotional portrait collage",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 6,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        310,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-07",
+      "name": "Shiva, Parvati & divine family",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 7,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        499,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "shiva",
+        "sivan",
+        "ganesha",
+        "ganesh",
+        "vinayagar",
+        "parvati"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-09",
+      "name": "Little Murugan in a white dhoti",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 9,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        122,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-10",
+      "name": "Warrior portrait strips",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 10,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        310,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-11",
+      "name": "Murugan on a peacock",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 11,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        499,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DA-12",
+      "name": "Murugan & peacock by the temple",
+      "category": "devotional",
+      "sheet": "devotional-a",
+      "designNumber": 12,
+      "image": "assets/devotional-a.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        687,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-01",
+      "name": "Murugan & Ayyappan with peacock and tiger",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 1,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        122,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்",
+        "ayyappa",
+        "ayyappan"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-02",
+      "name": "Murugan seated on a peacock",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 2,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        310,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-03",
+      "name": "Murugan in a green dhoti",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 3,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        499,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-05",
+      "name": "Murugan in red & gold",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 5,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        122,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-06",
+      "name": "Baby Ayyappan with tiger cub",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 6,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        310,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "ayyappa",
+        "ayyappan"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-07",
+      "name": "Little Krishna with a mango",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 7,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        499,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "krishna",
+        "kannan",
+        "கிருஷ்ணர்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-08",
+      "name": "Little deity in prayer",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 8,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        687,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-09",
+      "name": "Murugan profile & vel",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 9,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        122,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-10",
+      "name": "Dancing Krishna & peacock",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 10,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        310,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "krishna",
+        "kannan",
+        "கிருஷ்ணர்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-11",
+      "name": "Murugan in profile",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 11,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        499,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DB-12",
+      "name": "Baby Murugan & peacock",
+      "category": "devotional",
+      "sheet": "devotional-b",
+      "designNumber": 12,
+      "image": "assets/devotional-b.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        687,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-01",
+      "name": "Sacred vel & peacock",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 1,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        122,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "vel",
+        "murugan",
+        "thaipusam"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-02",
+      "name": "Little Murugan & peacock",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 2,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        310,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-03",
+      "name": "Murugan with peacock portrait",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 3,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        499,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-04",
+      "name": "Murugan in a peacock flourish",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 4,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        687,
+        228,
+        165,
+        167
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-05",
+      "name": "Ornamental vel",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 5,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        122,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "vel",
+        "murugan",
+        "thaipusam"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-07",
+      "name": "Joyful child portrait",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 7,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        499,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-08",
+      "name": "Vel, rooster & peacock",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 8,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        687,
+        439,
+        165,
+        147
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "vel",
+        "murugan",
+        "thaipusam"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-09",
+      "name": "Muruga Tamil lettering",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 9,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        122,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-10",
+      "name": "Winged vel",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 10,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        310,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "vel",
+        "murugan",
+        "thaipusam"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-11",
+      "name": "Vel Tamil calligraphy",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 11,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        499,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "vel",
+        "murugan",
+        "thaipusam"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    },
+    {
+      "id": "DC-12",
+      "name": "Murugan & peacock feather portrait",
+      "category": "devotional",
+      "sheet": "devotional-c",
+      "designNumber": 12,
+      "image": "assets/devotional-c.webp",
+      "imageWidth": 971,
+      "imageHeight": 1173,
+      "crop": [
+        687,
+        629,
+        165,
+        146
+      ],
+      "colours": [
+        "Black",
+        "White",
+        "Lavender",
+        "Red",
+        "Dusky pink",
+        "Royal blue",
+        "Beige"
+      ],
+      "ages": [
+        "1–2 years",
+        "3–4 years",
+        "5–6 years",
+        "7–8 years",
+        "9–10 years"
+      ],
+      "active": true,
+      "tags": [
+        "muruga",
+        "murugan",
+        "karthikeya",
+        "kartikeya",
+        "subramanya",
+        "vel",
+        "thaipusam",
+        "முருகன்"
+      ],
+      "personalisable": false,
+      "previewType": "artwork"
+    }
+  ],
+  "pricing": {
+    "christmas": null,
+    "essentials": null,
+    "devotional": {
+      "from": 299,
+      "currency": "INR",
+      "source": "Original Devotional A, B and C catalogues; starting price, final quote confirmed before ordering"
+    },
+    "bulkTiers": []
+  },
+  "sizeCharts": {
+    "essentials": {
+      "title": "Everyday cotton",
+      "measurementNote": "Chest is the flat width, measured armpit to armpit, not the circumference. Lay a well-fitting T-shirt flat and compare its width and shoulder-to-hem length. Ages are approximate; use measurements if an age falls between bands.",
+      "rows": [
+        [
+          20,
+          "0–1 year",
+          10.5,
+          14
+        ],
+        [
+          22,
+          "1–2 years",
+          11,
+          15
+        ],
+        [
+          24,
+          "2–3 years",
+          11.5,
+          16
+        ],
+        [
+          26,
+          "3–4 years",
+          13,
+          17
+        ],
+        [
+          28,
+          "4–5 years",
+          14,
+          18
+        ],
+        [
+          30,
+          "6–7 years",
+          15,
+          19.5
+        ],
+        [
+          32,
+          "8–9 years",
+          16,
+          21
+        ],
+        [
+          34,
+          "10–11 years",
+          17,
+          22.5
+        ]
+      ]
+    }
+  }
+}
