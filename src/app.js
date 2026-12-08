@@ -165,7 +165,6 @@ function showProduct(product, updateURL = true) {
   $('#product-size-note').textContent = product.category === 'essentials' ? 'Size number + approximate age. Chest means flat width, armpit to armpit. See the size guide for measurements.' : 'These are the catalogue’s age bands, not garment measurements. If your child falls between bands, choose “Help me choose” and add their measurements below.';
   $('#child-name-label').hidden = !product.personalisable;
   $('#child-name').disabled = !product.personalisable;
-  $('#design-permalink').href = designURL(product);
   $('#share-status').textContent = '';
   $('#share-fallback').hidden = true;
   if (updateURL) history.pushState({ design: product.id }, '', `/?design=${encodeURIComponent(product.id)}`);
@@ -180,7 +179,6 @@ function showProduct(product, updateURL = true) {
       const back = node('a', 'text-link design-back', 'Back to collection');
       back.href = '/#collections';
       $('.dialog-close', dialog).remove();
-      $('#design-permalink').remove();
       const heading = node('h1', '', product.name);
       heading.id = 'product-title';
       $('#product-title').replaceWith(heading);
